@@ -43,4 +43,10 @@ yarn dev           # or `npm run dev`
 
 # Create production build
 yarn build         # or `npm run build`
+```
+
+## Recent Updates
+
+- Quick **Copy** and **WhatsApp Share** buttons directly in the Devanagari Output card
+- Live **word & character count** display
 
